@@ -1,0 +1,24 @@
+﻿body {
+}
+.myrow{
+    display: flex;
+    flex-wrap:wrap;
+}
+.left{
+    flex: 0 0 auto;
+    width: 30%;
+}
+.right{
+    flex: 0 0 auto;
+    width: 70%;
+}
+.buttonAD {
+    padding: 10px 20px;
+    font-size: 14px;
+    color: #000000;
+    background-color: rgba(0, 0, 0, 0.1);
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
